@@ -1,0 +1,9 @@
+{
+  "default": {
+    "has_tpose": false,
+    "ref_frame": 0,
+    "scale": 1.0,
+    "fps": 30.0
+  },
+  "files": {}
+}
